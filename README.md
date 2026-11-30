@@ -26,6 +26,12 @@ Mở [bộ trình chiếu](http://127.0.0.1:4173/#/bia) trong Edge hoặc Chrome
 
 Cửa sổ người nói có slide hiện tại, slide tiếp theo, ghi chú và đồng hồ. Nếu trình duyệt chặn cửa sổ mới, cho phép pop-up của localhost. Khi dùng hai màn hình, chuyển cửa sổ khán giả sang màn chiếu và giữ cửa sổ người nói trên laptop.
 
+## Ghi chú khi duyệt slide
+
+Bấm **Ghi chú** trên thanh điều khiển hoặc mở [bản dành cho người duyệt](https://charlieminh.github.io/mln131-civic-editorial/?ghi-chu=1). Ngăn bên dưới tự chuyển sang ghi chú của slide đang xem. Ghi chú được lưu riêng trong trình duyệt của người viết. Để gửi cho nhóm, bấm **Tải ghi chú** và gửi tệp JSON. Người nhận bấm **Mở tệp ghi chú** để đưa nhận xét vào các slide tương ứng. Khi một slide đã có ghi chú, nội dung từ tệp được thêm bên dưới.
+
+Ngăn duyệt tự ẩn khi vào toàn màn hình. Bản PDF vẫn dành cho nội dung trình chiếu. Chế độ người nói giữ nguyên lời dẫn của nhóm.
+
 ## Xuất PDF
 
 Bấm nút PDF trên thanh điều khiển để tải ngay bản 17 trang dùng offline. Sau khi sửa nội dung slide, chạy npm run qa với máy chủ đang hoạt động để tạo lại tệp tải xuống. Cũng có thể mở [bản in](http://127.0.0.1:4173/?print-pdf). Trong Chrome hoặc Edge, dùng Ctrl+P, chọn Save as PDF, bật Background graphics và tắt Headers and footers. Bản dự phòng đã xuất nằm tại `public-preview/MLN131-du-phong.pdf`.

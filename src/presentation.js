@@ -5,6 +5,7 @@ const deck = new Reveal(document.querySelector('.reveal'), {
   center:false, hash:true, controls:false, progress:true, slideNumber:'c/t',
   showSlideNumber:'all', transition:reduceMotion?'none':'fade', transitionSpeed:'fast',
   backgroundTransition:reduceMotion?'none':'fade', autoAnimate:false,
+  scrollActivationWidth:0,
   pdfSeparateFragments:false, pdfMaxPagesPerSlide:1, showNotes:false,
   plugins:[RevealNotes]
 });

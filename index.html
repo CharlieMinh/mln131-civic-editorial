@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MLN131 — Dân chủ và Nhà nước pháp quyền</title><link rel="stylesheet" href="assets/vendor/reset.css"><link rel="stylesheet" href="assets/vendor/reveal.css"><link rel="stylesheet" href="src/tokens.css"><link rel="stylesheet" href="src/slides.css"><link rel="stylesheet" href="src/print.css"></head>
+<html lang="vi"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MLN131 — Dân chủ và Nhà nước pháp quyền</title><link rel="stylesheet" href="assets/vendor/reset.css"><link rel="stylesheet" href="assets/vendor/reveal.css"><link rel="stylesheet" href="src/tokens.css"><link rel="stylesheet" href="src/slides.css"><link rel="stylesheet" href="src/slide-feedback.css"><link rel="stylesheet" href="src/print.css"></head>
 <body><main class="reveal" aria-label="Bài thuyết trình MLN131"><div class="slides">
 <section id="bia" class="cover dark" aria-label="Dân chủ xã hội chủ nghĩa và Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam">
   <article class="sheet">
@@ -175,13 +175,31 @@
   <aside class="notes"><p>TV1 mở slide sau phần nhận xét cuối buổi. “Nhóm 2 xin cảm ơn thầy và các bạn đã lắng nghe, đặt câu hỏi và góp ý cho phần trình bày của nhóm.”</p></aside>
 </section>
 </div></main>
+<section id="slide-feedback" class="slide-feedback" aria-labelledby="slide-feedback-title" hidden>
+  <header>
+    <h2 id="slide-feedback-title">Ghi chú</h2>
+    <button type="button" id="slide-feedback-close" aria-label="Đóng ngăn ghi chú">Đóng</button>
+  </header>
+  <textarea id="slide-feedback-text" aria-labelledby="slide-feedback-title" rows="3" placeholder="Ghi nhận xét cho slide này…"></textarea>
+  <div class="slide-feedback-footer">
+    <p id="slide-feedback-status" role="status">Tự lưu trên trình duyệt này.</p>
+    <div class="slide-feedback-actions">
+      <button type="button" id="slide-feedback-export" disabled>Tải ghi chú</button>
+      <label class="slide-feedback-file">
+        <span aria-hidden="true">Mở tệp ghi chú</span>
+        <input type="file" id="slide-feedback-file" aria-label="Mở tệp ghi chú" accept=".json,application/json">
+      </label>
+    </div>
+  </div>
+</section>
 <nav class="deck-controls" aria-label="Điều khiển trình chiếu">
   <button type="button" data-action="prev" title="Slide trước (←)" aria-label="Slide trước"><span class="icon" style="--icon:url('../assets/icons/chevron-left.svg')" aria-hidden="true"></span></button>
   <button type="button" data-action="next" title="Slide sau (→)" aria-label="Slide sau"><span class="icon" style="--icon:url('../assets/icons/chevron-right.svg')" aria-hidden="true"></span></button>
   <button type="button" data-action="overview" title="Tổng quan (Esc)" aria-label="Tổng quan slide"><span class="icon" style="--icon:url('../assets/icons/layout-grid.svg')" aria-hidden="true"></span></button>
   <button type="button" data-action="notes" title="Chế độ người nói (S)" aria-label="Chế độ người nói"><span class="icon" style="--icon:url('../assets/icons/presentation.svg')" aria-hidden="true"></span></button>
   <button type="button" data-action="fullscreen" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><span class="icon" style="--icon:url('../assets/icons/maximize.svg')" aria-hidden="true"></span></button>
+  <button type="button" id="slide-feedback-toggle" class="slide-feedback-toggle" aria-controls="slide-feedback" aria-expanded="false" disabled>Ghi chú</button>
   <a class="pdf-download" href="public-preview/MLN131-du-phong.pdf" download="MLN131-Dan-chu-va-Nha-nuoc-phap-quyen.pdf" title="Tải PDF toàn bộ 17 slide" aria-label="Tải PDF toàn bộ 17 slide"><span class="icon" style="--icon:url('../assets/icons/file-down.svg')" aria-hidden="true"></span><span>PDF</span></a>
 </nav>
-<script src="assets/vendor/reveal.js"></script><script src="assets/vendor/notes.js"></script><script src="assets/vendor/gsap.min.js"></script><script src="src/motion.js"></script><script src="src/presentation.js"></script>
+<script src="assets/vendor/reveal.js"></script><script src="assets/vendor/notes.js"></script><script src="assets/vendor/gsap.min.js"></script><script src="src/motion.js"></script><script src="src/presentation.js?v=ghi-chu"></script><script src="src/slide-feedback.js"></script>
 </body></html>
