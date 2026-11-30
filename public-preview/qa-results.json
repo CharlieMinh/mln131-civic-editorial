@@ -1,0 +1,11 @@
+{
+  "tested": [
+    "1920x1080: 17 slides, tiến/lùi, overview, font, tải cục bộ",
+    "1366x768: 17 slides, tiến/lùi, overview, font, tải cục bộ",
+    "Liên kết sâu, kết thúc vẽ SVG, dọn GSAP khi đổi slide, ghi chú trong cửa sổ người nói",
+    "Fullscreen API: vào và thoát",
+    "PDF: 17 trang Reveal, nền in và trạng thái cuối của động hiệu",
+    "Nút PDF tải đúng bản toàn bộ 17 slide từ slide Sơn Hạ"
+  ],
+  "issues": []
+}

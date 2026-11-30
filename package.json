@@ -1,0 +1,23 @@
+{
+  "name": "civic-editorial",
+  "version": "1.0.0",
+  "description": "",
+  "scripts": {
+    "start": "node server.mjs",
+    "qa": "node qa.mjs"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "@fontsource-variable/noto-serif": "5.3.0",
+    "@fontsource/be-vietnam-pro": "5.3.0",
+    "gsap": "3.15.1",
+    "lucide-static": "1.84.0",
+    "reveal.js": "6.0.2"
+  },
+  "devDependencies": {
+    "playwright": "1.65.1"
+  }
+}

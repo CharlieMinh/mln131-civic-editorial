@@ -1,0 +1,19 @@
+@import url('./typography.css');
+
+:root {
+  --burgundy:#8C1D25;
+  --ivory:#F6F2E9;
+  --ink:#24221F;
+  --gold:#B49A6C;
+  --stone:#DAD3C7;
+  --deep:#580F17;
+  --serif:"Noto Serif Variable",serif;
+  --sans:"Be Vietnam Pro",sans-serif;
+  --safe:88px;
+  --gap:32px;
+  --line:color-mix(in srgb,var(--ink) 28%,var(--ivory));
+  --r-background-color:var(--ink);
+  --r-main-font:var(--sans);
+  --r-main-color:var(--ink);
+  --r-link-color:var(--burgundy);
+}

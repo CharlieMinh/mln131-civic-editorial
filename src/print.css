@@ -1,0 +1,16 @@
+html.print-pdf,html.reveal-print,body.print-pdf{background:white}
+html.print-pdf .deck-controls,html.reveal-print .deck-controls,body.print-pdf .deck-controls{display:none}
+@media print {
+  body {-webkit-print-color-adjust:exact;print-color-adjust:exact}
+  .deck-controls,.reveal .progress,.reveal .slide-number{display:none!important}
+  [data-head],[data-step],.cover-photo,.report-figure img{opacity:1!important;transform:none!important;clip-path:none!important;visibility:visible!important}
+  .draw{stroke-dasharray:none!important;stroke-dashoffset:0!important}
+}
+
+html.print-pdf .reveal .pdf-page section{background:var(--ivory)!important}
+html.print-pdf .reveal .pdf-page section.dark{background:var(--deep)!important}
+html.print-pdf .reveal .pdf-page .sheet{width:1920px;height:1080px}
+
+@media print {
+  .sheet:after { background-image:none }
+}
