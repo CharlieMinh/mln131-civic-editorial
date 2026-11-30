@@ -37,7 +37,7 @@ Bấm nút PDF trên thanh điều khiển để tải ngay bản 17 trang dùng
 - `src/presentation.js` cấu hình Reveal và điều khiển. `src/motion.js` quản lý vòng đời GSAP.
 - `assets/` chứa các thư viện và tài nguyên cục bộ.
 - `public-preview/contact-sheet.png` tổng hợp 17 slide.
-- Bảng màu, chủ đích bố cục và nguồn ảnh ở `DESIGN.md`.
+- Bảng màu và chủ đích bố cục ở `DESIGN.md`. Nguồn tư liệu, ảnh và giấy phép ở [SOURCES.md](SOURCES.md) và slide 16.
 
 ## Chạy kiểm tra lại
 

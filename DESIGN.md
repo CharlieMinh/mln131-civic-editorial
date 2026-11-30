@@ -19,11 +19,11 @@ Noto Serif dùng cho tiêu đề, mốc năm, số liệu và câu chuyển. Be 
 
 ## Bố cục theo nội dung
 
-- Bìa dùng ảnh Nhà Quốc hội, cắt theo chiều dọc ở phần bên phải và ghi tác giả, giấy phép.
+- Bìa dùng ảnh Nhà Quốc hội, cắt theo chiều dọc ở phần bên phải.
 - Câu hỏi mở, đáp án và phản biện dùng Deep Burgundy để phân biệt nhịp tương tác.
 - Dòng thời gian, so sánh, quan hệ hai chiều và các danh sách phương hướng có bố cục riêng theo logic nội dung.
 - Dẫn chứng Sơn Hạ dùng bố cục hai cột, với ảnh nguyên trang 6 được phóng lớn bên trái và hai nhóm số liệu bên phải. 8.430 ngày công và 320 triệu đồng là phần huy động được báo cáo riêng với 5 công trình được giám sát và 3 nội dung kiến nghị được tiếp thu.
-- Bốn khung có trang nguồn hoặc căn cứ pháp lý được liên kết trực tiếp khi cần đối chiếu. Tài liệu nguồn đầy đủ ở slide 16. Slide 11–12 dùng bảng đối chiếu và sơ đồ ba bước. Slide 17 dùng Deep Burgundy và Noto Serif để kết bài.
+- Dẫn chiếu học thuật và pháp lý nằm ở slide liên quan. Slide 11–12 dùng bảng đối chiếu và sơ đồ ba bước. Slide 17 dùng Deep Burgundy và Noto Serif để kết bài.
 
 ## Chuyển động
 
@@ -31,10 +31,5 @@ Reveal chuyển slide bằng fade. GSAP làm hiện tiêu đề, các mốc theo
 
 ## Hình ảnh
 
-- [Nhà Quốc hội Việt Nam](https://commons.wikimedia.org/wiki/File:Vietnam_National_Assembly_Building.jpg), David Stanley, [CC BY 2.0](https://creativecommons.org/licenses/by/2.0/). Bản trình chiếu có cắt cúp và điều chỉnh tông bằng CSS.
-- Ảnh nguyên trang 6 lấy từ báo cáo UBND xã Sơn Hạ. Nguồn gắn trực tiếp trên slide 09.
-- Sơ đồ tuyến đường, dòng thời gian và quan hệ hai chiều được dựng bằng SVG. Các nút trình chiếu dùng biểu tượng Lucide cục bộ.
-
-- Slide 02 dùng [ảnh đường nông thôn Điện Bàn, Quảng Nam](https://commons.wikimedia.org/wiki/File:Quang_Nam_Country_Road.JPG), Dragfyre, [CC BY-SA 3.0](https://creativecommons.org/licenses/by-sa/3.0/). Ảnh được cắt cúp và giảm bão hòa, có nhãn minh họa.
-- Slide 03 dùng [ảnh hòm phiếu tại Bảo tàng Lịch sử quốc gia](https://www.vietnam.vn/en/cung-ngam-hom-phieu-duoc-dung-trong-cuoc-bau-cu-dau-tien-cach-day-80-nam), Minh Anh/Vietnam+.
-- Slide 05 dùng [ảnh sinh viên Đại học Sư phạm Hà Nội trong ngày bầu cử](https://baochinhphu.vn/chum-anh-cu-tri-ca-nuoc-no-nuc-tham-gia-ngay-hoi-non-song-102260315090321241.htm), VGP/Thúy Hà.
+- Slide 16, **Nguồn tư liệu và hình ảnh**, tập trung thông tin về tác giả, nguồn gốc, giấy phép và cách ảnh được xử lý. Hồ sơ chi tiết lưu trong [SOURCES.md](SOURCES.md).
+- Dòng thời gian và quan hệ hai chiều được dựng bằng SVG. Các nút trình chiếu dùng biểu tượng Lucide cục bộ.
