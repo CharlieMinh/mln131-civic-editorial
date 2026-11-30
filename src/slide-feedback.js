@@ -10,6 +10,8 @@
   const status = document.querySelector('#slide-feedback-status');
   const download = document.querySelector('#slide-feedback-export');
   const fileInput = document.querySelector('#slide-feedback-file');
+  const share = document.querySelector('#slide-feedback-share');
+  const merge = document.querySelector('#slide-feedback-merge');
   const storagePrefix = 'mln131:civic-editorial:slide-feedback:';
   const fileFormat = 'mln131-slide-feedback-v1';
   const separator = '\n\n—\n\n';
@@ -17,14 +19,17 @@
   const pending = new Set();
   let slides;
   let currentId;
+  let shared;
   let open = new URLSearchParams(location.search).get('ghi-chu') === '1';
   let storageReadable = true;
 
   function updateStatus(message) {
     const savedHere = storageReadable && !pending.size;
-    status.textContent = [message, savedHere
+    const current = shared ? shared.status(currentId) : savedHere
       ? 'Tự lưu trên trình duyệt này.'
-      : 'Chưa tự lưu được. Hãy tải ghi chú trước khi đóng trang.'].filter(Boolean).join(' ');
+      : 'Chưa tự lưu được. Hãy tải ghi chú trước khi đóng trang.';
+    const next = [message, current].filter(Boolean).join(' ');
+    if (status.textContent !== next) status.textContent = next;
     download.disabled = notes.size === 0;
   }
 
@@ -34,6 +39,10 @@
   }
 
   function save(id, text) {
+    if (shared) {
+      shared.update(id, text);
+      return;
+    }
     remember(id, text);
     try {
       if (notes.has(id)) localStorage.setItem(storagePrefix + id, text);
@@ -44,15 +53,26 @@
     }
   }
 
+  function showSharedNotes() {
+    for (const id of slides) remember(id, shared.text(id));
+    const value = shared.text(currentId);
+    if (editor.value !== value) editor.value = value;
+    editor.disabled = !shared.canEdit();
+    fileInput.disabled = !shared.canEdit();
+    merge.hidden = !shared.hasConflict(currentId);
+    updateStatus();
+  }
+
   function showSlideNote() {
     const slide = deck.getCurrentSlide();
     currentId = slide.id;
     const number = String(deck.getIndices().h + 1).padStart(2, '0');
     const title = slide.getAttribute('aria-label').replace(/<br\s*\/?>/gi, ' ');
     heading.textContent = `Ghi chú · ${number} — ${title}`;
-    editor.value = notes.get(currentId) ?? '';
+    editor.value = shared ? shared.text(currentId) : notes.get(currentId) ?? '';
     editor.scrollTop = 0;
-    updateStatus();
+    if (shared) showSharedNotes();
+    else updateStatus();
   }
 
   function showPanel() {
@@ -64,14 +84,21 @@
     toggle.setAttribute('aria-expanded', String(visible));
     document.body.classList.toggle('slide-feedback-open', visible);
     deck.layout();
+    shared?.show(visible);
   }
 
   function initialize() {
     slides = new Set(deck.getSlides().map(slide => slide.id));
-    try {
-      for (const id of slides) remember(id, localStorage.getItem(storagePrefix + id));
-    } catch {
-      storageReadable = false;
+    shared = window.connectSlideFeedback?.(showSharedNotes);
+    if (shared) {
+      share.hidden = false;
+      editor.maxLength = 10000;
+    } else {
+      try {
+        for (const id of slides) remember(id, localStorage.getItem(storagePrefix + id));
+      } catch {
+        storageReadable = false;
+      }
     }
     deck.on('slidechanged', showSlideNote);
     new ResizeObserver(() => deck.layout()).observe(document.querySelector('.reveal'));
@@ -91,13 +118,23 @@
   });
   document.addEventListener('fullscreenchange', showPanel);
 
+  share.addEventListener('click', async () => {
+    try {
+      await navigator.clipboard.writeText(shared.link(currentId));
+      updateStatus('Đã sao chép link phòng.');
+    } catch {
+      updateStatus('Trình duyệt chưa cho phép sao chép link phòng.');
+    }
+  });
+  merge.addEventListener('click', () => shared.merge(currentId));
+
   editor.addEventListener('input', () => {
     save(currentId, editor.value);
     updateStatus();
   });
 
   window.addEventListener('storage', event => {
-    if (!event.key?.startsWith(storagePrefix)) return;
+    if (shared || !event.key?.startsWith(storagePrefix)) return;
     const id = event.key.slice(storagePrefix.length);
     if (!slides?.has(id) || pending.has(id)) return;
     remember(id, event.newValue);
@@ -139,11 +176,18 @@
       return;
     }
 
+    const merged = [];
     for (const [id, incoming] of imported) {
       const existing = notes.get(id);
       if (existing === incoming || existing?.split(separator).includes(incoming)) continue;
-      save(id, existing ? existing + separator + incoming : incoming);
+      const text = existing ? existing + separator + incoming : incoming;
+      if (shared && text.length > 10000) {
+        updateStatus('Tệp có ghi chú vượt giới hạn 10.000 ký tự sau khi ghép.');
+        return;
+      }
+      merged.push([id, text]);
     }
+    for (const [id, text] of merged) save(id, text);
     showSlideNote();
     updateStatus(`Đã mở ghi chú cho ${imported.length} slide.`);
   });

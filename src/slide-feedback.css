@@ -79,6 +79,7 @@
 }
 
 .slide-feedback-footer { flex-wrap: wrap; }
+.slide-feedback-actions { flex-wrap: wrap; }
 
 .slide-feedback-footer p { margin: 0; }
 

@@ -28,7 +28,9 @@ Cửa sổ người nói có slide hiện tại, slide tiếp theo, ghi chú và
 
 ## Ghi chú khi duyệt slide
 
-Bấm **Ghi chú** trên thanh điều khiển hoặc mở [bản dành cho người duyệt](https://charlieminh.github.io/mln131-civic-editorial/?ghi-chu=1). Ngăn bên dưới tự chuyển sang ghi chú của slide đang xem. Ghi chú được lưu riêng trong trình duyệt của người viết. Để gửi cho nhóm, bấm **Tải ghi chú** và gửi tệp JSON. Người nhận bấm **Mở tệp ghi chú** để đưa nhận xét vào các slide tương ứng. Khi một slide đã có ghi chú, nội dung từ tệp được thêm bên dưới.
+Bấm **Ghi chú** để mở ngăn của slide đang xem. Mở bằng **link phòng của nhóm** để dùng ghi chú chung. Mọi thiết bị mở cùng link sẽ thấy nội dung đã lưu cập nhật trong vài giây khi ngăn ghi chú đang mở. Bấm **Sao chép link phòng** để chia sẻ với người cần quyền xem và sửa. Nếu hai người sửa cùng một ghi chú, bản đang gõ được giữ lại và có thể dùng **Ghép hai bản**.
+
+Trang trình chiếu thông thường hỗ trợ ghi chú cá nhân trong trình duyệt. Để đưa ghi chú cũ vào phòng, bấm **Tải ghi chú** ở trang thông thường, mở link phòng rồi chọn **Mở tệp ghi chú**. Nội dung từ tệp được thêm vào các slide tương ứng. Tệp JSON cũng có thể dùng để sao lưu.
 
 Ngăn duyệt tự ẩn khi vào toàn màn hình. Bản PDF vẫn dành cho nội dung trình chiếu. Chế độ người nói giữ nguyên lời dẫn của nhóm.
 
@@ -41,6 +43,7 @@ Bấm nút PDF trên thanh điều khiển để tải ngay bản 17 trang dùng
 - `index.html` chứa cấu trúc, nội dung và speaker notes.
 - `src/tokens.css`, `typography.css`, `slides.css` và `print.css` chứa các lớp giao diện.
 - `src/presentation.js` cấu hình Reveal và điều khiển. `src/motion.js` quản lý vòng đời GSAP.
+- `src/slide-feedback-sync.js` đồng bộ ghi chú của link phòng với API trong `notes-backend/`. API chạy trên Vercel và lưu dữ liệu trong Blob riêng. Biến `NOTES_KEY_HASH` chứa SHA-256 của mã phòng. Khóa phòng được chia sẻ qua liên kết riêng của nhóm.
 - `assets/` chứa các thư viện và tài nguyên cục bộ.
 - `public-preview/contact-sheet.png` tổng hợp 17 slide.
 - Bảng màu và chủ đích bố cục ở `DESIGN.md`. Nguồn tư liệu, ảnh và giấy phép ở [SOURCES.md](SOURCES.md) và slide 16.
