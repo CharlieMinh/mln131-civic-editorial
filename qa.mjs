@@ -1,4 +1,5 @@
 import assert from 'node:assert/strict';
+import { createHash } from 'node:crypto';
 import { mkdir, readFile, writeFile } from 'node:fs/promises';
 import { chromium } from 'playwright';
 
@@ -87,6 +88,11 @@ try {
   await exercise.route('**/*',route=>route.request().url().startsWith(url)?route.continue():route.abort());
   await exercise.goto(url+'/#/on-tap');
   await ready(exercise);
+  for (const [path, attribute] of [['src/exercise.css','href'],['src/exercise.js','src']]) {
+    const asset = (await readFile(path,'utf8')).replace(/\r\n/g,'\n');
+    const version = createHash('sha256').update(asset).digest('hex').slice(0,12);
+    assert.equal(await exercise.locator('['+attribute+'^="'+path+'"]').getAttribute(attribute),path+'?v='+version);
+  }
   const cards = exercise.locator('.exercise-card');
   const ranks = exercise.locator('.exercise-rank');
   const submit = exercise.getByRole('button',{name:'Chốt đáp án'});
