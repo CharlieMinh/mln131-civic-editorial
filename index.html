@@ -1,5 +1,5 @@
 <!doctype html>
-<html lang="vi"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MLN131 — Dân chủ và Nhà nước pháp quyền</title><link rel="stylesheet" href="assets/vendor/reset.css"><link rel="stylesheet" href="assets/vendor/reveal.css"><link rel="stylesheet" href="src/tokens.css"><link rel="stylesheet" href="src/slides.css"><link rel="stylesheet" href="src/documentary.css"><link rel="stylesheet" href="src/slide-feedback.css"><link rel="stylesheet" href="src/print.css"></head>
+<html lang="vi"><head><meta charset="utf-8"><link rel="icon" href="data:,"><meta name="viewport" content="width=device-width,initial-scale=1"><title>MLN131 — Dân chủ và Nhà nước pháp quyền</title><link rel="stylesheet" href="assets/vendor/reset.css"><link rel="stylesheet" href="assets/vendor/reveal.css"><link rel="stylesheet" href="src/tokens.css"><link rel="stylesheet" href="src/slides.css"><link rel="stylesheet" href="src/documentary.css"><link rel="stylesheet" href="src/slide-feedback.css"><link rel="stylesheet" href="src/game.css"><link rel="stylesheet" href="src/print.css"></head>
 <body><main class="reveal" aria-label="Bài thuyết trình MLN131"><div class="slides">
 <section id="bia" class="cover dark" aria-label="Dân chủ xã hội chủ nghĩa và Nhà nước pháp quyền xã hội chủ nghĩa ở Việt Nam">
   <article class="sheet">
@@ -186,6 +186,69 @@
   </article>
   <aside class="notes"><p>TV1 mở slide sau phần nhận xét cuối buổi. “Nhóm 2 xin cảm ơn thầy và các bạn đã lắng nghe, đặt câu hỏi và góp ý cho phần trình bày của nhóm.”</p></aside>
 </section>
+
+<section id="giai-ma" class="game-slide" aria-label="Giải mã manh mối">
+  <article class="sheet">
+    <div class="running"><span>MLN131 <i></i> NHÓM 2</span><span>18</span></div>
+    <div class="game-intro" data-game-screen="intro">
+      <div class="game-hero">
+        <div class="game-heading">
+          <span class="icon game-puzzle" style="--icon:url('../assets/icons/puzzle.svg')" aria-hidden="true"></span>
+          <h2 data-head>Giải mã<br>manh mối</h2>
+        </div>
+        <p class="game-subtitle">Tìm từ khóa qua các manh mối</p>
+        <p class="game-description">Cả lớp cùng giải 5 câu về dân chủ và Nhà nước pháp quyền.</p>
+        <button type="button" class="game-primary" data-game-action="start">
+          <span class="icon" style="--icon:url('../assets/icons/play.svg')" aria-hidden="true"></span>
+          Bắt đầu game
+        </button>
+        <a class="game-primary game-print-link" href="https://charlieminh.github.io/mln131-civic-editorial/#/giai-ma">Chơi trên web</a>
+      </div>
+      <div class="game-instructions">
+        <h3><span class="icon" style="--icon:url('../assets/icons/book-open.svg')" aria-hidden="true"></span> Hướng dẫn chơi</h3>
+        <ol class="game-steps">
+          <li><span>1</span> Đọc ba manh mối của từng câu.</li>
+          <li><span>2</span> Chọn từ khóa phù hợp nhất trong bảng.</li>
+        </ol>
+        <div class="game-example">
+          <h3>Ví dụ minh họa</h3>
+          <ol class="game-clues">
+            <li><span>Manh mối 1</span><p>Trái nghĩa với “khách”.</p></li>
+            <li><span>Manh mối 2</span><p>Đứng sau từ “làm”.</p></li>
+            <li><span>Manh mối 3</span><p>Đứng sau từ “dân” trong tên chủ đề.</p></li>
+          </ol>
+          <p class="game-bank-label">Bảng từ khóa</p>
+          <ul class="game-bank game-demo-bank">
+            <li>Đại diện</li><li class="game-demo-answer"><span class="visually-hidden">Đáp án </span>Chủ</li><li>Pháp</li>
+            <li>Trực tiếp</li><li>Dân</li><li>Quyền</li>
+          </ul>
+        </div>
+      </div>
+    </div>
+    <div class="game-round" data-game-screen="round" hidden>
+      <div class="game-round-heading">
+        <div><p class="game-round-count" id="game-round-progress" data-game-count></p><h2 tabindex="-1" aria-describedby="game-round-progress">Tìm từ khóa</h2></div>
+        <button type="button" class="game-secondary" data-game-action="intro">Về hướng dẫn</button>
+      </div>
+      <ol class="game-clues" data-game-clues></ol>
+      <p class="game-bank-label">Bảng từ khóa <span>Chọn bằng chuột hoặc phím 1–6</span></p>
+      <div class="game-bank game-live-bank" data-game-options></div>
+      <div class="game-round-footer">
+        <p role="status" aria-live="polite" data-game-feedback></p>
+        <button type="button" class="game-primary" data-game-action="next" hidden></button>
+      </div>
+    </div>
+    <div class="game-finish" data-game-screen="finish" hidden>
+      <h2 tabindex="-1">Đã giải mã xong</h2>
+      <p data-game-score></p>
+      <div class="game-finish-actions">
+        <button type="button" class="game-primary" data-game-action="start">Chơi lại</button>
+        <button type="button" class="game-secondary" data-game-action="intro">Về hướng dẫn</button>
+      </div>
+    </div>
+  </article>
+  <aside class="notes"><p>Chiếu slide hướng dẫn. Đọc ví dụ “Chủ”, sau đó bấm Bắt đầu game. Mời lớp thống nhất một đáp án cho mỗi câu. Người điều khiển chọn trên màn chiếu, đọc lời giải ngắn và bấm sang câu tiếp theo.</p></aside>
+</section>
 </div></main>
 <section id="slide-feedback" class="slide-feedback" aria-labelledby="slide-feedback-title" hidden>
   <header>
@@ -213,7 +276,7 @@
   <button type="button" data-action="notes" title="Chế độ người nói (S)" aria-label="Chế độ người nói"><span class="icon" style="--icon:url('../assets/icons/presentation.svg')" aria-hidden="true"></span></button>
   <button type="button" data-action="fullscreen" title="Toàn màn hình (F)" aria-label="Toàn màn hình"><span class="icon" style="--icon:url('../assets/icons/maximize.svg')" aria-hidden="true"></span></button>
   <button type="button" id="slide-feedback-toggle" class="slide-feedback-toggle" aria-controls="slide-feedback" aria-expanded="false" disabled>Ghi chú</button>
-  <a class="pdf-download" href="public-preview/MLN131-du-phong.pdf" download="MLN131-Dan-chu-va-Nha-nuoc-phap-quyen.pdf" title="Tải PDF toàn bộ 17 slide" aria-label="Tải PDF toàn bộ 17 slide"><span class="icon" style="--icon:url('../assets/icons/file-down.svg')" aria-hidden="true"></span><span>PDF</span></a>
+  <a class="pdf-download" href="public-preview/MLN131-du-phong.pdf" download="MLN131-Dan-chu-va-Nha-nuoc-phap-quyen.pdf" title="Tải PDF toàn bộ 18 slide" aria-label="Tải PDF toàn bộ 18 slide"><span class="icon" style="--icon:url('../assets/icons/file-down.svg')" aria-hidden="true"></span><span>PDF</span></a>
 </nav>
-<script src="assets/vendor/reveal.js"></script><script src="assets/vendor/notes.js"></script><script src="assets/vendor/gsap.min.js"></script><script src="src/motion.js"></script><script src="src/slide-feedback-sync.js"></script><script src="src/presentation.js?v=ghi-chu"></script><script src="src/slide-feedback.js?v=phong"></script>
+<script src="assets/vendor/reveal.js"></script><script src="assets/vendor/notes.js"></script><script src="assets/vendor/gsap.min.js"></script><script src="src/motion.js"></script><script src="src/slide-feedback-sync.js"></script><script src="src/presentation.js?v=ghi-chu"></script><script src="src/slide-feedback.js?v=phong"></script><script src="src/game.js"></script>
 </body></html>

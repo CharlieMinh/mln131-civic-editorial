@@ -29,6 +29,10 @@ Noto Serif dùng cho tiêu đề, mốc năm, số liệu và câu chuyển. Be 
 
 Reveal chuyển slide bằng fade. GSAP làm hiện tiêu đề, các mốc theo thứ tự, vẽ đường SVG và chuyển động nhẹ trên ảnh bìa. Animation được gắn với slide đang hiện và dọn trạng thái khi rời slide. Chế độ giảm chuyển động và bản PDF dùng trạng thái hoàn chỉnh.
 
+## Slide trò chơi
+
+Slide 18 dùng nền xanh đậm, điểm nhấn vàng và đường dẫn màu xanh sáng theo ảnh tham chiếu. Bố cục hướng dẫn và ví dụ dành cho màn hình 16:9. Bản PDF giữ trang hướng dẫn và có liên kết mở game trên web.
+
 ## Hình ảnh
 
 - Đặt ảnh màu và liên kết văn bản cạnh nội dung cần đối chiếu. Chú thích nêu chủ thể, địa điểm hoặc thời điểm đã xác minh và dẫn tới nguồn.

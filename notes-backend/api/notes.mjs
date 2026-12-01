@@ -5,7 +5,7 @@ const path = 'mln131/review-notes.json';
 const slides = new Set([
   'bia', 'mo-dau', 'lich-su', 'ban-chat', 'hinh-thuc', 'quan-he', 'sau-dac-diem',
   'phat-huy', 'son-ha', 'phuong-huong', 'hai-co-che', 'gop-y', 'on-tap', 'doi-chieu',
-  'phan-bien', 'nguon', 'cam-on'
+  'phan-bien', 'nguon', 'cam-on', 'giai-ma'
 ]);
 const emptyNote = { text: '', revision: null };
 

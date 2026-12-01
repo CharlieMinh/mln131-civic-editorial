@@ -1,6 +1,6 @@
 # Nguồn tư liệu và hình ảnh
 
-Số ở cột đầu là vị trí xuất hiện trong bộ 17 slide. Chú thích cạnh ảnh mở trang để đối chiếu. Slide 16 ghi công tác giả và dẫn tới nguồn. Hồ sơ dưới đây ghi chi tiết xuất xứ, phạm vi sử dụng và cách xử lý từng tệp.
+Số ở cột đầu là vị trí xuất hiện trong bộ 18 slide. Chú thích cạnh ảnh mở trang để đối chiếu. Slide 16 ghi công tác giả và dẫn tới nguồn. Hồ sơ dưới đây ghi chi tiết xuất xứ, phạm vi sử dụng và cách xử lý từng tệp.
 
 ## Ảnh tư liệu
 
