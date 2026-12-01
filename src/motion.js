@@ -18,7 +18,7 @@ window.installDeckMotion = function (deck) {
       const paths = slide.querySelectorAll('.draw');
       if (paths.length) timeline.fromTo(paths, {strokeDasharray:1, strokeDashoffset:1}, {strokeDashoffset:0, duration:slide.classList.contains('timeline')?.74:1.02}, .12);
       if (slide.classList.contains('cover')) timeline.from('.cover-photo img', {scale:1.035, duration:1.35}, 0);
-      if (slide.classList.contains('documentary')) timeline.from('.report-figure img', {clipPath:'inset(0 0 0 100%)', duration:.8}, .15);
+      if (slide.classList.contains('documentary')) timeline.from('.son-ha-photo img', {clipPath:'inset(0 0 0 100%)', duration:.8}, .15);
     }, slide);
   }
   deck.on('ready', ({currentSlide}) => play(currentSlide));

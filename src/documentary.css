@@ -1,5 +1,5 @@
 
-/* Documentary plates and primary-source facsimiles */
+/* Documentary photography and source links */
 .doc-figure { min-width: 0; }
 .doc-frame { overflow: hidden; background: var(--stone); }
 .doc-frame img { width: 100%; height: 100%; display: block; object-fit: cover; }
@@ -8,8 +8,6 @@
 .reveal .doc-figure figcaption a:hover, .reveal .plate-caption a:hover { text-decoration: underline; }
 .plate-caption { position: absolute; right: var(--safe); bottom: 102px; font: 500 21px/1.4 var(--sans); }
 .cover .plate-caption { text-shadow: 0 1px 4px var(--ink); }
-.legal-facsimile .doc-frame { background: var(--stone); border: 1px solid var(--line); padding: 23px; }
-.legal-facsimile .doc-frame img { object-fit: contain; object-position: center top; background: white; }
 
 .opening-layout { grid-template-columns: 7fr 5fr; gap: 70px; }
 .opening-document .doc-frame { height: 640px; border-top: 2px solid var(--gold); }
@@ -24,18 +22,18 @@
   gap: 22px;
 }
 .archive-main { grid-area: group; }
-.archive-main .doc-frame { height: 485px; background: var(--ink); }
-.archive-main .doc-frame img { object-fit: contain; }
+.archive-main .doc-frame { height: 460px; }
+.archive-main img { object-position: center 52%; }
 .archive-detail {
   grid-area: detail;
   display: grid;
-  grid-template-columns: 172px 1fr;
+  grid-template-columns: 220px 1fr;
   gap: 25px;
   align-items: center;
   border-top: 1px solid var(--line);
   padding-top: 16px;
 }
-.archive-detail .doc-frame { height: 148px; background: none; }
+.archive-detail .doc-frame { height: 153px; background: none; }
 .archive-detail .doc-frame img { object-fit: contain; object-position: left center; }
 .archive-detail figcaption { margin: 0; max-width: 460px; }
 
@@ -61,7 +59,13 @@
 .concept-spread .concept-columns p { font-size: 29px; margin: 0; }
 .concept-spread .base-rule { margin: 32px 0 0; display: grid; gap: 12px; padding: 22px 28px; font-size: 26px; }
 .concept-spread .base-rule span { border: 0; padding: 0; }
-.concept-spread .doc-frame { height: 525px; }
+.constitution-record { display: grid; grid-template-columns: 285px 1fr; gap: 36px; align-items: center; }
+.constitution-book .doc-frame { aspect-ratio: 662 / 1023; }
+.constitution-book img { object-fit: contain; }
+.constitution-quote { border-left: 2px solid var(--gold); padding: 30px 0 30px 32px; }
+.constitution-quote blockquote { margin: 23px 0; font: 600 52px/1.19 var(--serif); color: var(--burgundy); text-wrap: balance; }
+.document-link { font-size: 23px; line-height: 1.4; }
+.reveal .document-link a { text-underline-offset: .24em; }
 
 .election-record .election-document .doc-frame { height: 426px; }
 .election-record .election-document img { height: 100%; object-position: center 54%; }
@@ -85,7 +89,8 @@
 .traits-spread .traits { margin: 0; }
 .traits-spread .rule-list { display: block; }
 .traits-spread .rule-list li { padding-block: 21px; }
-.hearing-document .doc-frame { height: 378px; }
+.hearing-document .doc-frame { height: 390px; }
+.hearing-document img { object-position: 55% 44%; }
 .characteristics .questioning-record .side-callout { margin: 30px 0 0; padding: 17px 22px; }
 .questioning-record .overline { font-size: 18px; }
 .questioning-record .accountability {
@@ -103,7 +108,10 @@
 .dialogue-document img { object-fit: contain; }
 .promote-record .promote-aside { font-size: 27px; margin-top: 20px; padding: 8px 0 8px 23px; }
 
-.report-figure > a { display: grid; place-items: center; }
+.son-ha-record { align-self: center; min-width: 0; }
+.son-ha-photo .doc-frame { aspect-ratio: 3 / 2; }
+.son-ha-photo img { object-fit: contain; }
+.son-ha-record .document-link { margin-top: 22px; padding-top: 16px; border-top: 1px solid var(--line); }
 .directions .direction-grid { grid-template-columns: 5.3fr 6.7fr; gap: 66px; margin-top: 57px; align-items: center; }
 .direction-grid .rule-list li { padding-block: 26px; }
 .court-document .doc-frame { height: 485px; }
@@ -115,8 +123,7 @@
 .table-visual .doc-frame { height: 177px; }
 .table-visual img { object-position: 50% 54%; }
 .table-visual figcaption { font-size: 18px; color: var(--ink); margin-top: 7px; margin-bottom: 13px; }
-.table-record .doc-frame { background: var(--ivory); }
-.table-record img { object-fit: cover; object-position: center 27%; }
+.table-vote img { object-position: center 55%; }
 
 .consult-spread { grid-template-columns: 5.8fr 6.2fr; gap: 65px; margin-top: 50px; }
 .consult-spread .process-label { margin-top: 0; margin-bottom: 24px; }
@@ -127,7 +134,8 @@
 .consult-spread .flow span { font-size: 29px; font-weight: 600; }
 .consult-spread .process-summary { font-size: 28px; margin-top: 24px; padding-block: 9px; }
 .consult-spread .process-channel { margin-top: 15px; }
-.amendment-document .doc-frame { height: 520px; }
+.consult-document .doc-frame { height: 535px; }
+.consult-document img { object-position: 50% 60%; }
 
 .exercise-grid { margin-top: 62px; align-items: start; }
 .exercise-grid blockquote { font-size: 45px; padding: 52px 50px; }
@@ -150,26 +158,28 @@
 .discussion-spread .qa-copy > p + p { font-size: 61px; line-height: 1.16; letter-spacing: -.03em; }
 .discussion-document .doc-frame { height: 540px; border-top: 2px solid var(--gold); }
 
-.references .reference-grid { grid-template-columns: 5.3fr 6.7fr; gap: 58px; margin-top: 45px; }
+.references .reference-grid { grid-template-columns: 4.25fr 7.75fr; gap: 48px; margin-top: 45px; }
 .references .reference-list li { padding: 10px 0; }
 .references .reference-list strong { font-size: 23px; }
 .references .reference-list span { font-size: 19px; margin-top: 3px; }
+.photo-credit-columns { display: grid; grid-template-columns: 1fr 1fr; gap: 28px; }
 .references .reference-list .visual-credit {
   display: grid;
-  grid-template-columns: 76px 1fr;
-  gap: 17px;
+  grid-template-columns: 62px 1fr;
+  gap: 13px;
   align-items: center;
   padding: 7px 0;
 }
-.visual-credit img { width: 76px; height: 46px; object-fit: cover; }
+.visual-credit img { width: 62px; height: 46px; object-fit: cover; }
 .visual-credit strong .credit-number {
   display: inline-block;
-  min-width: 123px;
-  margin: 0 10px 0 0;
+  margin: 0 5px 0 0;
   color: var(--ink);
   font-size: 18px;
   font-variant-numeric: tabular-nums;
 }
+.photo-credits .reference-list strong { font-size: 21px; }
+.photo-credits .reference-list span { font-size: 17px; }
 .references .reference-detail { margin-top: 17px; }
 
 .thanks .closing-plate { position: absolute; inset: 0 0 0 50%; z-index: -2; }

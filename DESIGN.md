@@ -22,7 +22,7 @@ Noto Serif dùng cho tiêu đề, mốc năm, số liệu và câu chuyển. Be 
 - Bìa dùng ảnh Nhà Quốc hội, cắt theo chiều dọc ở phần bên phải.
 - Câu hỏi mở, đáp án và phản biện dùng Deep Burgundy để phân biệt nhịp tương tác.
 - Dòng thời gian, so sánh, quan hệ hai chiều và các danh sách phương hướng có bố cục riêng theo logic nội dung.
-- Dẫn chứng Sơn Hạ dùng bố cục hai cột, với ảnh nguyên trang 6 được phóng lớn bên trái và hai nhóm số liệu bên phải. 8.430 ngày công và 320 triệu đồng là phần huy động được báo cáo riêng với 5 công trình được giám sát và 3 nội dung kiến nghị được tiếp thu.
+- Dẫn chứng Sơn Hạ dùng bố cục hai cột, với ảnh màu có chú thích và liên kết mở nguyên trang 6 ở bên trái, hai nhóm số liệu ở bên phải. 8.430 ngày công và 320 triệu đồng là phần huy động được báo cáo riêng với 5 công trình được giám sát và 3 nội dung kiến nghị được tiếp thu.
 - Dẫn chiếu học thuật và pháp lý nằm ở slide liên quan. Slide 11–12 dùng bảng đối chiếu và sơ đồ ba bước. Slide 17 dùng Deep Burgundy và Noto Serif để kết bài.
 
 ## Chuyển động
@@ -31,8 +31,8 @@ Reveal chuyển slide bằng fade. GSAP làm hiện tiêu đề, các mốc theo
 
 ## Hình ảnh
 
-- Đặt ảnh tư liệu và bản trích văn bản cạnh nội dung cần đối chiếu. Chú thích nêu chủ thể, địa điểm hoặc thời điểm đã xác minh và dẫn tới nguồn.
-- Ảnh lưu trữ giữ sắc độ của bản công bố. Ảnh Điện Bàn được ghi là minh họa cho tình huống giả định. Các bản trích Hiến pháp và Công báo giữ nguyên nội dung phần được chọn từ PDF.
+- Đặt ảnh màu và liên kết văn bản cạnh nội dung cần đối chiếu. Chú thích nêu chủ thể, địa điểm hoặc thời điểm đã xác minh và dẫn tới nguồn.
+- Ảnh được trình bày bằng màu của bản công bố. Ảnh Điện Bàn được ghi là minh họa cho tình huống giả định. Các liên kết văn bản mở đúng trang PDF gốc.
 
 - Slide 16, **Nguồn tư liệu và hình ảnh**, tập trung thông tin về tác giả, nguồn gốc, giấy phép và cách ảnh được xử lý. Hồ sơ chi tiết lưu trong [SOURCES.md](SOURCES.md).
 - Dòng thời gian và quan hệ hai chiều được dựng bằng SVG. Các nút trình chiếu dùng biểu tượng Lucide cục bộ.
