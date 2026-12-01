@@ -99,9 +99,9 @@
 
 .promote-layout { grid-template-columns: 6.4fr 5.6fr; gap: 78px; align-items: start; }
 .promote-layout .rule-list li { padding-block: 22px; }
-.community-document .doc-frame { height: 470px; }
-.community-document img { object-position: center 48%; }
-.promote-record .promote-aside { font-size: 34px; margin-top: 22px; padding: 8px 0 8px 23px; }
+.dialogue-document .doc-frame { aspect-ratio: 3 / 2; }
+.dialogue-document img { object-fit: contain; }
+.promote-record .promote-aside { font-size: 27px; margin-top: 20px; padding: 8px 0 8px 23px; }
 
 .report-figure > a { display: grid; place-items: center; }
 .directions .direction-grid { grid-template-columns: 5.3fr 6.7fr; gap: 66px; margin-top: 57px; align-items: center; }
