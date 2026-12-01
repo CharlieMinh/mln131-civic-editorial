@@ -82,6 +82,38 @@ try {
   await motion.close();
 
 
+  const exercise = await browser.newPage({viewport:{width:1366,height:768},reducedMotion:'reduce'});
+  monitor(exercise);
+  await exercise.route('**/*',route=>route.request().url().startsWith(url)?route.continue():route.abort());
+  await exercise.goto(url+'/#/on-tap');
+  await ready(exercise);
+  const cards = exercise.locator('.exercise-card');
+  const ranks = exercise.locator('.exercise-rank');
+  assert.equal(await cards.count(),4);
+  assert.deepEqual(await ranks.allTextContents(),['—','—','—','—']);
+  await cards.nth(1).focus();
+  await exercise.keyboard.press('Enter');
+  await cards.nth(3).click();
+  await cards.nth(0).click();
+  await cards.nth(2).click();
+  assert.deepEqual(await ranks.allTextContents(),['3','1','4','2']);
+  await exercise.getByRole('status').filter({hasText:'Đủ 4 thẻ'}).waitFor();
+  await cards.nth(3).click();
+  assert.deepEqual(await ranks.allTextContents(),['2','1','3','—']);
+  await exercise.keyboard.press('ArrowRight');
+  await exercise.waitForFunction(()=>deck.getCurrentSlide().id==='doi-chieu');
+  assert.deepEqual(await exercise.locator('#doi-chieu .flow li span').allTextContents(),[
+    'Công khai thông tin','Cộng đồng bàn và quyết định','Tổ chức thực hiện và giám sát','Theo dõi phản hồi và kết quả xử lý'
+  ]);
+  await exercise.keyboard.press('ArrowLeft');
+  await exercise.waitForFunction(()=>deck.getCurrentSlide().id==='on-tap');
+  assert.deepEqual(await ranks.allTextContents(),['2','1','3','—']);
+  await exercise.getByRole('button',{name:'Làm lại'}).click();
+  assert.deepEqual(await ranks.allTextContents(),['—','—','—','—']);
+  assert.equal(await exercise.getByRole('button',{name:'Làm lại'}).isDisabled(),true);
+  await exercise.close();
+  tested.push('Slide 13–14: xếp thẻ bằng bàn phím và chuột, bỏ chọn, làm lại và đối chiếu khi offline');
+
   const gamePage = await browser.newPage({viewport:{width:1366,height:768},reducedMotion:'reduce'});
   monitor(gamePage);
   await gamePage.goto(url+'/#/giai-ma');

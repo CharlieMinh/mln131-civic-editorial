@@ -1,0 +1,79 @@
+/* The presenter records the order suggested by the class. */
+.exercise .exercise-grid {
+  grid-template-columns: minmax(0, 5.7fr) minmax(0, 6.3fr);
+  gap: 66px;
+  margin-top: 54px;
+}
+.exercise .exercise-case blockquote {
+  font-size: 36px;
+  line-height: 1.38;
+  padding: 33px 38px;
+}
+.exercise .exercise-case cite { margin-top: 18px; }
+.reveal .exercise-prompt { margin-top: 21px; font-size: 25px; font-weight: 600; }
+.exercise .exercise-document { margin-top: 23px !important; }
+.exercise .exercise-document .doc-frame { height: 220px; }
+.exercise-order { border-top: 2px solid var(--gold); padding-top: 23px; }
+.exercise-order h3 { color: var(--burgundy); font: 600 42px/1.2 var(--serif); }
+.reveal .exercise-screen-hint, .reveal .exercise-print-hint {
+  margin-top: 11px;
+  margin-bottom: 22px;
+  font-size: 26px;
+}
+.reveal .exercise-cards {
+  display: grid;
+  gap: 12px;
+  list-style: none;
+  padding: 0;
+}
+.exercise-card {
+  box-sizing: border-box;
+  display: grid;
+  width: 100%;
+  min-height: 91px;
+  grid-template-columns: 57px minmax(0,1fr);
+  gap: 21px;
+  align-items: center;
+  border: 1px solid var(--line);
+  padding: 15px 21px;
+  background: transparent;
+  color: var(--ink);
+  font: 600 29px/1.24 var(--sans);
+  text-align: left;
+  cursor: pointer;
+}
+.exercise-card:hover { background: color-mix(in srgb,var(--stone) 45%,var(--ivory)); }
+.exercise-card[aria-pressed="true"] { background: var(--burgundy); border-color: var(--burgundy); color: var(--ivory); }
+.exercise-card:focus-visible, .exercise-reset:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.exercise-rank {
+  display: grid;
+  place-items: center;
+  width: 56px;
+  height: 56px;
+  border: 1px solid var(--gold);
+  color: var(--burgundy);
+  font: 650 29px/1 var(--serif);
+}
+.exercise-card[aria-pressed="true"] .exercise-rank { background: var(--ivory); border-color: var(--ivory); }
+.exercise-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 22px; margin-top: 21px; }
+.exercise-status { font-size: 23px; font-weight: 500; }
+.exercise-reset {
+  flex: none;
+  padding: 11px 17px;
+  border: 1px solid var(--line);
+  background: transparent;
+  color: var(--burgundy);
+  font: 600 22px/1.1 var(--sans);
+  cursor: pointer;
+}
+.exercise-reset:disabled { color: var(--ink); opacity: .5; cursor: default; }
+.reveal .exercise-print-hint { display: none; }
+
+html.print-pdf .reveal .exercise-print-hint,
+html.reveal-print .reveal .exercise-print-hint { display: block; }
+html.print-pdf .exercise-screen-hint, html.print-pdf .exercise-toolbar,
+html.reveal-print .exercise-screen-hint, html.reveal-print .exercise-toolbar { display: none; }
+@media print {
+  .reveal .exercise-print-hint { display: block; }
+  .exercise-screen-hint, .exercise-toolbar { display: none; }
+}
