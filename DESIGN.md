@@ -31,5 +31,8 @@ Reveal chuyển slide bằng fade. GSAP làm hiện tiêu đề, các mốc theo
 
 ## Hình ảnh
 
+- Đặt ảnh tư liệu và bản trích văn bản cạnh nội dung cần đối chiếu. Chú thích nêu chủ thể, địa điểm hoặc thời điểm đã xác minh và dẫn tới nguồn.
+- Ảnh lưu trữ giữ sắc độ của bản công bố. Ảnh Điện Bàn được ghi là minh họa cho tình huống giả định. Các bản trích Hiến pháp và Công báo giữ nguyên nội dung phần được chọn từ PDF.
+
 - Slide 16, **Nguồn tư liệu và hình ảnh**, tập trung thông tin về tác giả, nguồn gốc, giấy phép và cách ảnh được xử lý. Hồ sơ chi tiết lưu trong [SOURCES.md](SOURCES.md).
 - Dòng thời gian và quan hệ hai chiều được dựng bằng SVG. Các nút trình chiếu dùng biểu tượng Lucide cục bộ.
