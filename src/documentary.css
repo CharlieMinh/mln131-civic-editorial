@@ -153,9 +153,8 @@
 .review-composition .flow span { font-size: 30px; }
 .review-composition .closing-line { margin-top: 36px !important; }
 
-.discussion-spread { grid-template-columns: 6fr 6fr; align-items: center; margin-top: 70px; }
-.discussion-spread .qa-copy { margin-top: 0; }
-.discussion-spread .qa-copy > p + p { font-size: 61px; line-height: 1.16; letter-spacing: -.03em; }
+.discussion-spread { grid-template-columns: 6fr 6fr; align-items: center; margin-top: 116px; }
+.discussion-spread h2 { max-width: 680px; text-wrap: initial; }
 .discussion-document .doc-frame { height: 540px; border-top: 2px solid var(--gold); }
 
 .references .reference-grid { grid-template-columns: 4.25fr 7.75fr; gap: 48px; margin-top: 45px; }

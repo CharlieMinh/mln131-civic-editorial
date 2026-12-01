@@ -47,6 +47,9 @@ try {
       sizes.push(id);
       if(viewport.width===1920) await page.screenshot({path:output+'/slide-'+String(i+1).padStart(2,'0')+'.png'});
     }
+    const discussion = page.locator('#phan-bien .sheet');
+    assert.equal(await discussion.locator('h2').textContent(),'Trao đổi và phản biện');
+    assert.equal(await discussion.getByText(/Ai được quyết định mức đóng góp|TÌNH HUỐNG TUYẾN ĐƯỜNG/i).count(),0);
     await page.keyboard.press('ArrowLeft');
     await page.waitForFunction(()=>deck.getCurrentSlide().id==='cam-on');
     await page.keyboard.press('Escape');

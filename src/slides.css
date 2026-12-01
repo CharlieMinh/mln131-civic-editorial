@@ -90,8 +90,6 @@ body{margin:0}
 .flow span{font-size:38px;font-weight:600;line-height:1.28}
 .closing-line{font-size:29px;margin-top:94px!important}
 .conclusion h2,.qa-slide h2{font-size:83px}
-.qa-copy{margin-top:73px}
-.qa-copy>p+p{font-family:var(--serif);font-size:105px;font-weight:500;letter-spacing:-.049em;line-height:1.06;margin-top:31px}
 .reference-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:48px}
 .reference-grid h3{font-size:29px;color:var(--burgundy);margin-bottom:16px}
 .reference-list{list-style:none}
@@ -189,8 +187,6 @@ html:fullscreen .deck-controls{bottom:15px;right:14px}
 .civic-process .flow{margin-top:55px!important}
 .reveal .process-summary{border-left:3px solid var(--gold);padding:14px 26px;margin-top:54px;font-size:31px}
 .reveal .process-channel{margin-top:18px;font-size:24px}
-.qa-copy.case-question{max-width:1500px}
-.qa-copy.case-question>p+p{font-size:82px;line-height:1.14}
 .thanks .sheet{display:grid;align-content:center}
 .thanks .sheet:before{content:"";position:absolute;right:-170px;top:90px;width:670px;height:670px;transform:rotate(24deg);border:1px solid var(--gold);opacity:.33;z-index:-1}
 .thanks h2{font-size:108px;line-height:1.1;letter-spacing:-.04em;border-left:3px solid var(--gold);padding-left:45px;margin-top:0}
