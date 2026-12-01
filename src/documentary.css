@@ -134,8 +134,8 @@
 .consult-spread .flow span { font-size: 29px; font-weight: 600; }
 .consult-spread .process-summary { font-size: 28px; margin-top: 24px; padding-block: 9px; }
 .consult-spread .process-channel { margin-top: 15px; }
-.consult-document .doc-frame { height: 535px; }
-.consult-document img { object-position: 50% 60%; }
+.consult-document .doc-frame { aspect-ratio: 2000 / 1334; }
+.consult-document img { object-fit: contain; }
 
 .exercise-grid { margin-top: 62px; align-items: start; }
 .exercise-grid blockquote { font-size: 45px; padding: 52px 50px; }
