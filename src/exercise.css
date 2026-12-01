@@ -44,7 +44,7 @@
 }
 .exercise-card:hover { background: color-mix(in srgb,var(--stone) 45%,var(--ivory)); }
 .exercise-card[aria-pressed="true"] { background: var(--burgundy); border-color: var(--burgundy); color: var(--ivory); }
-.exercise-card:focus-visible, .exercise-reset:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
+.exercise-card:focus-visible, .exercise-reset:focus-visible, .exercise-submit:focus-visible { outline: 3px solid var(--gold); outline-offset: 3px; }
 .exercise-rank {
   display: grid;
   place-items: center;
@@ -57,7 +57,11 @@
 .exercise-card[aria-pressed="true"] .exercise-rank { background: var(--ivory); border-color: var(--ivory); }
 .exercise-toolbar { display: flex; justify-content: space-between; align-items: center; gap: 22px; margin-top: 21px; }
 .exercise-status { font-size: 23px; font-weight: 500; }
-.exercise-reset {
+.exercise-status[data-result] { padding: 9px 14px; font-size: 25px; font-weight: 700; }
+.exercise-status[data-result="correct"] { background: #deebdf; color: #184c32; }
+.exercise-status[data-result="incorrect"] { background: #f2dfe1; color: #74202b; }
+.exercise-actions { display: flex; gap: 10px; }
+.exercise-reset, .exercise-submit {
   flex: none;
   padding: 11px 17px;
   border: 1px solid var(--line);
@@ -66,6 +70,9 @@
   font: 600 22px/1.1 var(--sans);
   cursor: pointer;
 }
+.exercise-submit { border-color: var(--burgundy); background: var(--burgundy); color: var(--ivory); }
+.exercise-submit:not(:disabled):hover { border-color: var(--deep); background: var(--deep); }
+.exercise-submit:disabled { border-color: var(--line); background: var(--stone); color: var(--ink); cursor: default; }
 .exercise-reset:disabled { color: var(--ink); opacity: .5; cursor: default; }
 .reveal .exercise-print-hint { display: none; }
 

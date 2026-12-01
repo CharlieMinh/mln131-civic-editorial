@@ -2,6 +2,9 @@
   const exercise = document.querySelector('#on-tap');
   const cards = [...exercise.querySelectorAll('.exercise-card')];
   const reset = exercise.querySelector('.exercise-reset');
+  const submit = exercise.querySelector('.exercise-submit');
+  const solution = [...document.querySelectorAll('#doi-chieu [data-exercise-step]')]
+    .map(step => step.dataset.exerciseStep);
   const status = exercise.querySelector('.exercise-status');
   const order = [];
 
@@ -14,8 +17,10 @@
         position ? ', vị trí ' + position : '';
     }
     reset.disabled = order.length === 0;
+    submit.disabled = order.length !== cards.length;
+    delete status.dataset.result;
     status.textContent = order.length === cards.length
-      ? 'Đủ 4 thẻ. Sang slide 14 để đối chiếu.'
+      ? 'Đủ 4 thẻ. Có thể chốt đáp án.'
       : 'Đã chọn ' + order.length + '/' + cards.length + ' thẻ.';
   }
 
@@ -27,6 +32,12 @@
       render();
     });
   }
+
+  submit.addEventListener('click', () => {
+    const correct = order.every((card, index) => card.dataset.exerciseStep === solution[index]);
+    status.dataset.result = correct ? 'correct' : 'incorrect';
+    status.textContent = correct ? 'Đúng thứ tự!' : 'Chưa đúng thứ tự.';
+  });
 
   reset.addEventListener('click', () => {
     order.length = 0;
