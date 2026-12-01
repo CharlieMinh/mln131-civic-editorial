@@ -26,9 +26,9 @@ Mở [bộ trình chiếu](http://127.0.0.1:4173/#/bia) trong Edge hoặc Chrome
 
 Cửa sổ người nói có slide hiện tại, slide tiếp theo, ghi chú và đồng hồ. Nếu trình duyệt chặn cửa sổ mới, cho phép pop-up của localhost. Khi dùng hai màn hình, chuyển cửa sổ khán giả sang màn chiếu và giữ cửa sổ người nói trên laptop.
 
-## Trò chơi trên slide 18
+## Trang hướng dẫn trò chơi
 
-Bấm **Bắt đầu game**, đọc ba manh mối rồi chọn từ khóa bằng chuột hoặc phím 1–6. Mỗi câu hiện lời giải trước khi chuyển tiếp. Có thể chơi lại hoặc về hướng dẫn. Trò chơi chạy khi trình chiếu offline qua máy chủ cục bộ. Trang 18 của PDF có nút mở trò chơi trên web.
+Slide 18 hiển thị luật chơi và ví dụ. Khi nhóm cung cấp link game, thêm thuộc tính `href` vào liên kết `#game-launch` trong `index.html`. Nút **Bắt đầu game** sẽ mở link trong tab mới. Sau khi gắn link, xuất lại PDF để trang 18 cũng có liên kết.
 
 ## Ghi chú khi duyệt slide
 

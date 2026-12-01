@@ -84,33 +84,26 @@ try {
 
   const gamePage = await browser.newPage({viewport:{width:1366,height:768},reducedMotion:'reduce'});
   monitor(gamePage);
-  await gamePage.route('**/*', route => route.request().url().startsWith(url) ? route.continue() : route.abort());
   await gamePage.goto(url+'/#/giai-ma');
   await ready(gamePage);
-  const start = gamePage.getByRole('button', {name:'Bắt đầu game'});
-  await start.focus();
-  await gamePage.keyboard.press('Enter');
-  await gamePage.getByText('Câu 1/5', {exact:true}).waitFor();
-  assert.equal(await gamePage.locator('[data-game-clues] li').count(),3);
-  assert.equal(await gamePage.locator('[data-game-options] button').count(),6);
-  const answers = ['4','3','3','5','2'];
-  for (const [position, answer] of answers.entries()) {
-    await gamePage.getByText('Câu '+(position+1)+'/5', {exact:true}).waitFor();
-    if (position === 2) await gamePage.getByRole('button', {name:'Hiến pháp', exact:true}).click();
-    else await gamePage.keyboard.press(answer);
-    assert.equal(await gamePage.locator('[data-game-options] button:disabled').count(),6);
-    const result = await gamePage.locator('[data-game-feedback]').textContent();
-    assert.ok(result.startsWith(position === 1 ? 'Đáp án là Đại diện. ' : 'Chính xác. '));
-    await gamePage.keyboard.press('Enter');
-  }
-  await gamePage.getByText('Cả lớp trả lời đúng 4/5 câu.', {exact:true}).waitFor();
-  await gamePage.getByRole('button', {name:'Chơi lại'}).click();
-  await gamePage.getByText('Câu 1/5', {exact:true}).waitFor();
-  await gamePage.getByRole('button', {name:'Về hướng dẫn'}).click();
-  await start.waitFor();
-  assert.equal(await gamePage.evaluate(() => deck.getCurrentSlide().id),'giai-ma');
-  tested.push('Slide 18: mở game, 5 câu, chuột và bàn phím, phản hồi, điểm và chơi lại khi offline');
+  const launch = gamePage.locator('#game-launch');
+  assert.equal(await launch.getAttribute('href'),null);
+  assert.equal(await launch.getAttribute('target'),'_blank');
+  assert.match(await launch.getAttribute('rel'),/noopener/);
+  await gamePage.getByText('Link game sẽ được cập nhật.', {exact:true}).waitFor();
+  assert.equal(await gamePage.locator('#giai-ma .game-clues li').count(),3);
+  assert.equal(await gamePage.locator('#giai-ma button, script[src="src/game.js"]').count(),0);
+  const sampleUrl = 'https://game.example/';
+  await gamePage.context().route(sampleUrl, route=>route.fulfill({body:'Game fixture'}));
+  await launch.evaluate((element, href)=>element.setAttribute('href',href),sampleUrl);
+  const popupPromise = gamePage.waitForEvent('popup');
+  await launch.click();
+  const gameTab = await popupPromise;
+  await gameTab.waitForURL(sampleUrl);
+  assert.equal(await gamePage.evaluate(()=>deck.getCurrentSlide().id),'giai-ma');
+  await gameTab.close();
   await gamePage.close();
+  tested.push('Slide 18: hướng dẫn, trạng thái chờ link và mở link mẫu ở tab mới');
 
   const pdf = await browser.newPage({viewport:{width:1920,height:1080},reducedMotion:'reduce'});
   monitor(pdf);

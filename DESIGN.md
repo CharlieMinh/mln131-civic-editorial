@@ -31,7 +31,7 @@ Reveal chuyển slide bằng fade. GSAP làm hiện tiêu đề, các mốc theo
 
 ## Slide trò chơi
 
-Slide 18 dùng nền xanh đậm, điểm nhấn vàng và đường dẫn màu xanh sáng theo ảnh tham chiếu. Bố cục hướng dẫn và ví dụ dành cho màn hình 16:9. Bản PDF giữ trang hướng dẫn và có liên kết mở game trên web.
+Slide 18 dùng nền xanh đậm, điểm nhấn vàng và đường dẫn màu xanh sáng theo ảnh tham chiếu. Bố cục hướng dẫn và ví dụ dành cho màn hình 16:9. Nút mở liên kết ngoài trong tab mới sau khi nhóm cung cấp địa chỉ. Bản PDF giữ trang hướng dẫn.
 
 ## Hình ảnh
 
