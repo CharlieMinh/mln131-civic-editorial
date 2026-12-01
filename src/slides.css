@@ -30,7 +30,7 @@ body{margin:0}
 .cover h1{font-size:82px;line-height:1.12;letter-spacing:-.037em;margin:32px 0 55px;text-wrap:initial}
 .cover h1 span{font-weight:500}
 .cover .people{font-size:28px}
-.question .sheet:before,.qa-slide .sheet:before{content:"";position:absolute;z-index:-1;right:-80px;top:175px;width:620px;height:620px;border:1px solid var(--gold);opacity:.24;transform:rotate(20deg)}
+.question .sheet:before{content:"";position:absolute;z-index:-1;right:-80px;top:175px;width:620px;height:620px;border:1px solid var(--gold);opacity:.24;transform:rotate(20deg)}
 .question h2{font-size:104px;margin-top:78px;letter-spacing:-.045em}
 .question-grid{display:grid;grid-template-columns:7fr 5fr;gap:70px;align-items:center;margin-top:96px}
 .question-grid .lede{font-size:39px;line-height:1.45;margin-top:24px;max-width:850px}
@@ -89,7 +89,7 @@ body{margin:0}
 .dark .flow b{color:var(--gold)}
 .flow span{font-size:38px;font-weight:600;line-height:1.28}
 .closing-line{font-size:29px;margin-top:94px!important}
-.conclusion h2,.qa-slide h2{font-size:83px}
+.conclusion h2{font-size:83px}
 .reference-grid{display:grid;grid-template-columns:1fr 1fr;gap:72px;margin-top:48px}
 .reference-grid h3{font-size:29px;color:var(--burgundy);margin-bottom:16px}
 .reference-list{list-style:none}
