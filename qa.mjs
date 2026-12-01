@@ -142,7 +142,7 @@ try {
   assert.equal(await launch.getAttribute('href'),null);
   assert.equal(await launch.getAttribute('target'),'_blank');
   assert.match(await launch.getAttribute('rel'),/noopener/);
-  await gamePage.getByText('Link game sẽ được cập nhật.', {exact:true}).waitFor();
+  assert.equal(await gamePage.locator('#giai-ma').getByText('Link game sẽ được cập nhật.', {exact:true}).count(),0);
   assert.equal(await gamePage.locator('#giai-ma .game-clues li').count(),3);
   assert.equal(await gamePage.locator('#giai-ma button, script[src="src/game.js"]').count(),0);
   const sampleUrl = 'https://game.example/';

@@ -70,8 +70,6 @@
 }
 .reveal .game-slide .game-primary[href]:hover { background: #ffe996; }
 .reveal .game-slide .game-primary:not([href]) { cursor: default; }
-.reveal .game-link-status { margin-top: 13px; color: var(--game-muted); font-size: 21px; }
-.game-primary[href] + .game-link-status { display: none; }
 .game-hero .game-primary { margin-top: 39px; padding: 26px 38px; font-size: 38px; text-transform: uppercase; }
 .game-hero .game-primary .icon { font-size: 41px; }
 
