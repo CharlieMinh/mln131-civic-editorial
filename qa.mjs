@@ -9,7 +9,7 @@ await mkdir(output,{recursive:true});
 const browser = await chromium.launch({channel:process.env.PLAYWRIGHT_CHANNEL || 'msedge',headless:true});
 const issues = [];
 const tested = [];
-const expected = ['bia','mo-dau','lich-su','ban-chat','hinh-thuc','quan-he','sau-dac-diem','phat-huy','son-ha','phuong-huong','hai-co-che','gop-y','on-tap','doi-chieu','phan-bien','nguon','cam-on','giai-ma'];
+const expected = ['bia','mo-dau','lich-su','ban-chat','hinh-thuc','quan-he','sau-dac-diem','phat-huy','son-ha','phuong-huong','hai-co-che','gop-y','on-tap','doi-chieu','giai-ma','phan-bien','nguon','cam-on'];
 const ready = page => page.waitForFunction(() => window.deck?.isReady() && document.fonts.status==='loaded');
 function monitor(page) {
   page.on('pageerror',error=>issues.push(error.message));
@@ -51,7 +51,7 @@ try {
     assert.equal(await discussion.locator('h2').textContent(),'Trao đổi và phản biện');
     assert.equal(await discussion.getByText(/Ai được quyết định mức đóng góp|TÌNH HUỐNG TUYẾN ĐƯỜNG/i).count(),0);
     await page.keyboard.press('ArrowLeft');
-    await page.waitForFunction(()=>deck.getCurrentSlide().id==='cam-on');
+    await page.waitForFunction(()=>deck.getCurrentSlide().id==='nguon');
     await page.keyboard.press('Escape');
     await page.waitForFunction(()=>deck.isOverview());
     await page.keyboard.press('Escape');
@@ -157,7 +157,7 @@ try {
   assert.equal(await gamePage.evaluate(()=>deck.getCurrentSlide().id),'giai-ma');
   await gameTab.close();
   await gamePage.close();
-  tested.push('Slide 18: hướng dẫn và mở liên kết trò chơi trong tab mới');
+  tested.push('Slide 15: hướng dẫn và mở liên kết trò chơi trong tab mới');
 
   const pdf = await browser.newPage({viewport:{width:1920,height:1080},reducedMotion:'reduce'});
   monitor(pdf);

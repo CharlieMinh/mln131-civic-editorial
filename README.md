@@ -28,7 +28,7 @@ Cửa sổ người nói có slide hiện tại, slide tiếp theo, ghi chú và
 
 ## Trang hướng dẫn trò chơi
 
-Slide 18 hiển thị luật chơi và ví dụ. Nút **Bắt đầu game** mở trò chơi trong tab mới. Liên kết trên trang 18 của PDF cần kết nối Internet để mở trò chơi.
+Slide 15 hiển thị luật chơi và ví dụ. Nút **Bắt đầu game** mở trò chơi trong tab mới. Liên kết trên trang 15 của PDF cần kết nối Internet để mở trò chơi.
 
 ## Ghi chú khi duyệt slide
 
