@@ -142,23 +142,22 @@ try {
   await gamePage.goto(url+'/#/giai-ma');
   await ready(gamePage);
   const launch = gamePage.locator('#game-launch');
-  assert.equal(await launch.getAttribute('href'),null);
+  const gameUrl = 'https://tnkhang5821.github.io/mln131-giai-ma-manh-moi/';
+  assert.equal(await launch.getAttribute('href'),gameUrl);
   assert.equal(await launch.getAttribute('target'),'_blank');
   assert.match(await launch.getAttribute('rel'),/noopener/);
   assert.equal(await gamePage.locator('#giai-ma').getByText('Link game sẽ được cập nhật.', {exact:true}).count(),0);
   assert.equal(await gamePage.locator('#giai-ma .game-clues li').count(),3);
   assert.equal(await gamePage.locator('#giai-ma button, script[src="src/game.js"]').count(),0);
-  const sampleUrl = 'https://game.example/';
-  await gamePage.context().route(sampleUrl, route=>route.fulfill({body:'Game fixture'}));
-  await launch.evaluate((element, href)=>element.setAttribute('href',href),sampleUrl);
+  await gamePage.context().route(gameUrl, route=>route.fulfill({body:'Game fixture'}));
   const popupPromise = gamePage.waitForEvent('popup');
   await launch.click();
   const gameTab = await popupPromise;
-  await gameTab.waitForURL(sampleUrl);
+  await gameTab.waitForURL(gameUrl);
   assert.equal(await gamePage.evaluate(()=>deck.getCurrentSlide().id),'giai-ma');
   await gameTab.close();
   await gamePage.close();
-  tested.push('Slide 18: hướng dẫn, trạng thái chờ link và mở link mẫu ở tab mới');
+  tested.push('Slide 18: hướng dẫn và mở liên kết trò chơi trong tab mới');
 
   const pdf = await browser.newPage({viewport:{width:1920,height:1080},reducedMotion:'reduce'});
   monitor(pdf);

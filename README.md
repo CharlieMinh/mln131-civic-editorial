@@ -28,7 +28,7 @@ Cửa sổ người nói có slide hiện tại, slide tiếp theo, ghi chú và
 
 ## Trang hướng dẫn trò chơi
 
-Slide 18 hiển thị luật chơi và ví dụ. Khi nhóm cung cấp link game, thêm thuộc tính `href` vào liên kết `#game-launch` trong `index.html`. Nút **Bắt đầu game** sẽ mở link trong tab mới. Sau khi gắn link, xuất lại PDF để trang 18 cũng có liên kết.
+Slide 18 hiển thị luật chơi và ví dụ. Nút **Bắt đầu game** mở trò chơi trong tab mới. Liên kết trên trang 18 của PDF cần kết nối Internet để mở trò chơi.
 
 ## Ghi chú khi duyệt slide
 
